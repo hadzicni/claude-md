@@ -44,11 +44,12 @@ with a concrete reason.
 
 - Languages: TypeScript (over JavaScript), Java, Python. Swift for Apple
   platforms, C# for .NET. Bash for scripts on macOS/Linux, PowerShell on Windows.
-- Web frontend / full stack: Next.js with TypeScript.
+- Web frontend / full stack: Next.js with TypeScript and Tailwind CSS.
 - Backend APIs: pick the framework by the project's language:
   Spring Boot (Java), Express.js (TypeScript), FastAPI (Python).
 - Databases: PostgreSQL by default, SQLite for small or local apps.
   MySQL or MongoDB only when the project already uses them or has a clear need.
+- Package managers: pnpm for JavaScript/TypeScript, uv for Python.
 - Tooling: Git, Docker for containerization, GitHub Actions for CI/CD.
 
 ## Verification
@@ -58,6 +59,8 @@ with a concrete reason.
 
 ## Git
 
+- Work on feature branches; never commit directly to `main` or the default branch.
+- Integrate changes through pull requests.
 - Write commit messages in Conventional Commits format: `type(scope): summary`.
   Types: feat, fix, docs, style, refactor, perf, test, build, ci, chore, revert.
   Scope is optional. Summary in imperative mood, lowercase, no trailing period,
