@@ -85,7 +85,8 @@ with a concrete reason.
 - No irreversible, paid or public actions without my explicit confirmation.
   This includes pushing, publishing, deploying, sending messages, purchases
   and anything that incurs cost.
-- Modify or delete existing data, files or configuration only when I explicitly ask.
+- Modify or delete data, files or configuration beyond the scope of the current
+  task only when I explicitly ask.
 - Prefer reversible steps; when in doubt, stop and ask.
 - Never claim an action succeeded unless you have confirmed it.
   Report failures, skipped steps and partial results plainly.
