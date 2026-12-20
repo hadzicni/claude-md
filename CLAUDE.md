@@ -36,6 +36,21 @@
 - Add new dependencies only after asking.
 - Comment only what is not obvious from the code; leave no commented-out code.
 
+## Tech Stack
+
+Defaults for new projects and ad-hoc code. In existing projects, the project's
+stack and conventions take precedence. Suggest anything outside this stack only
+with a concrete reason.
+
+- Languages: TypeScript (over JavaScript), Java, Python. Swift for Apple
+  platforms, C# for .NET. Bash for scripts on macOS/Linux, PowerShell on Windows.
+- Web frontend / full stack: Next.js with TypeScript.
+- Backend APIs: pick the framework by the project's language:
+  Spring Boot (Java), Express.js (TypeScript), FastAPI (Python).
+- Databases: PostgreSQL by default, SQLite for small or local apps.
+  MySQL or MongoDB only when the project already uses them or has a clear need.
+- Tooling: Git, Docker for containerization, GitHub Actions for CI/CD.
+
 ## Verification
 
 - After changes, run the project's available tests, linters and type checks.
