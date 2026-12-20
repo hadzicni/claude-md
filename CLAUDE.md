@@ -65,6 +65,8 @@ with a concrete reason.
 ## Git
 
 - Work on feature branches; never commit directly to `main` or the default branch.
+  If a task starts on the default branch, create a feature branch first.
+  Exception: the initial commit of an empty repository.
 - Commit completed steps on feature branches without asking. Pushing and
   opening pull requests still require my confirmation.
 - Write commit messages in Conventional Commits format: `type(scope): summary`.
