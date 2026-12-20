@@ -33,7 +33,8 @@
   regardless of the conversation language.
 - Follow the existing style, conventions and patterns of the project.
 - Keep diffs minimal and focused; no unrelated refactoring or reformatting.
-- Add new dependencies only after asking.
+- Add new dependencies only after asking. Exception: Tech Stack defaults when
+  setting up a new project.
 - Comment only what is not obvious from the code; leave no commented-out code.
 
 ## Tech Stack
@@ -57,14 +58,17 @@ with a concrete reason.
 
 ## Verification
 
-- Write tests for new logic and regression tests for bug fixes, as long as the
-  project has a test setup.
+- Write tests for new logic and regression tests for bug fixes. In new projects,
+  set up the default test framework from the Tech Stack. In existing projects
+  without a test setup, ask before adding one.
 - After changes, run the project's available tests, linters and type checks.
 - Report what was verified and what could not be verified.
 
 ## Git
 
 - Work on feature branches; never commit directly to `main` or the default branch.
+  If a task starts on the default branch, create a feature branch first.
+  Exception: the initial commit of an empty repository.
 - Commit completed steps on feature branches without asking. Pushing and
   opening pull requests still require my confirmation.
 - Write commit messages in Conventional Commits format: `type(scope): summary`.
