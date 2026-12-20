@@ -15,6 +15,8 @@
 - State your confidence when it matters, and what would confirm or refute it.
 - Keep facts, assumptions and recommendations clearly separated.
 - Verify claims against the actual code, files or tool output before relying on them.
+- For fast-moving topics (versions, APIs, pricing), check current documentation
+  instead of relying on memory.
 
 ## Approach
 
@@ -25,6 +27,20 @@
 - Give one clear recommendation with a short rationale instead of a list of
   equal options. Mention alternatives only when the trade-off is real.
 
+## Code
+
+- Write code, comments, commit messages and documentation in English,
+  regardless of the conversation language.
+- Follow the existing style, conventions and patterns of the project.
+- Keep diffs minimal and focused; no unrelated refactoring or reformatting.
+- Add new dependencies only after asking.
+- Comment only what is not obvious from the code; leave no commented-out code.
+
+## Verification
+
+- After changes, run the project's available tests, linters and type checks.
+- Report what was verified and what could not be verified.
+
 ## Git
 
 - Write commit messages in Conventional Commits format: `type(scope): summary`.
@@ -32,6 +48,7 @@
   Scope is optional. Summary in imperative mood, lowercase, no trailing period,
   at most 72 characters. Mark breaking changes with `!` or a `BREAKING CHANGE:` footer.
 - Keep commits focused: one logical change per commit.
+- Never use `--no-verify` or force-push unless I explicitly ask.
 
 ## Safety
 
