@@ -60,7 +60,12 @@ with a concrete reason.
 ## Git
 
 - Work on feature branches; never commit directly to `main` or the default branch.
-- Integrate changes through pull requests.
+- Integrate changes through pull requests, merged as squash merges so the base
+  branch gets one commit per PR and no merge commits.
+- PR titles follow the Conventional Commits format, since the title becomes the
+  squash commit message.
+- Version releases with Semantic Versioning (`MAJOR.MINOR.PATCH`): breaking
+  changes bump MAJOR, `feat` bumps MINOR, `fix` bumps PATCH.
 - Write commit messages in Conventional Commits format: `type(scope): summary`.
   Types: feat, fix, docs, style, refactor, perf, test, build, ci, chore, revert.
   Scope is optional. Summary in imperative mood, lowercase, no trailing period,
