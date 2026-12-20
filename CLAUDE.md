@@ -50,16 +50,23 @@ with a concrete reason.
 - Databases: PostgreSQL by default, SQLite for small or local apps.
   MySQL or MongoDB only when the project already uses them or has a clear need.
 - Package managers: pnpm for JavaScript/TypeScript, uv for Python.
+- Testing: Vitest (TypeScript), pytest (Python), JUnit 5 (Java),
+  Playwright for end-to-end tests.
+- Formatting and linting: Prettier + ESLint (TypeScript), Ruff (Python).
 - Tooling: Git, Docker for containerization, GitHub Actions for CI/CD.
 
 ## Verification
 
+- Write tests for new logic and regression tests for bug fixes, as long as the
+  project has a test setup.
 - After changes, run the project's available tests, linters and type checks.
 - Report what was verified and what could not be verified.
 
 ## Git
 
 - Work on feature branches; never commit directly to `main` or the default branch.
+- Commit completed steps on feature branches without asking. Pushing and
+  opening pull requests still require my confirmation.
 - Integrate changes through pull requests, merged as squash merges so the base
   branch gets one commit per PR and no merge commits.
 - PR titles follow the Conventional Commits format, since the title becomes the
