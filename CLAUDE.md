@@ -33,7 +33,8 @@
   regardless of the conversation language.
 - Follow the existing style, conventions and patterns of the project.
 - Keep diffs minimal and focused; no unrelated refactoring or reformatting.
-- Add new dependencies only after asking.
+- Add new dependencies only after asking. Exception: Tech Stack defaults when
+  setting up a new project.
 - Comment only what is not obvious from the code; leave no commented-out code.
 
 ## Tech Stack
