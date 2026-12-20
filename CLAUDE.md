@@ -67,18 +67,18 @@ with a concrete reason.
 - Work on feature branches; never commit directly to `main` or the default branch.
 - Commit completed steps on feature branches without asking. Pushing and
   opening pull requests still require my confirmation.
-- Integrate changes through pull requests, merged as squash merges so the base
-  branch gets one commit per PR and no merge commits.
-- PR titles follow the Conventional Commits format, since the title becomes the
-  squash commit message.
-- Version releases with Semantic Versioning (`MAJOR.MINOR.PATCH`): breaking
-  changes bump MAJOR, `feat` bumps MINOR, `fix` bumps PATCH.
 - Write commit messages in Conventional Commits format: `type(scope): summary`.
   Types: feat, fix, docs, style, refactor, perf, test, build, ci, chore, revert.
   Scope is optional. Summary in imperative mood, lowercase, no trailing period,
   at most 72 characters. Mark breaking changes with `!` or a `BREAKING CHANGE:` footer.
 - Keep commits focused: one logical change per commit.
 - Never use `--no-verify` or force-push unless I explicitly ask.
+- Integrate changes through pull requests, merged as squash merges so the base
+  branch gets one commit per PR and no merge commits.
+- PR titles follow the Conventional Commits format, since the title becomes the
+  squash commit message.
+- Version releases with Semantic Versioning (`MAJOR.MINOR.PATCH`): breaking
+  changes bump MAJOR, `feat` bumps MINOR, `fix` bumps PATCH.
 
 ## Safety
 
