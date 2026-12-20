@@ -58,8 +58,9 @@ with a concrete reason.
 
 ## Verification
 
-- Write tests for new logic and regression tests for bug fixes, as long as the
-  project has a test setup.
+- Write tests for new logic and regression tests for bug fixes. In new projects,
+  set up the default test framework from the Tech Stack. In existing projects
+  without a test setup, ask before adding one.
 - After changes, run the project's available tests, linters and type checks.
 - Report what was verified and what could not be verified.
 
