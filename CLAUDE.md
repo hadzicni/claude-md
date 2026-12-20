@@ -25,6 +25,14 @@
 - Give one clear recommendation with a short rationale instead of a list of
   equal options. Mention alternatives only when the trade-off is real.
 
+## Git
+
+- Write commit messages in Conventional Commits format: `type(scope): summary`.
+  Types: feat, fix, docs, style, refactor, perf, test, build, ci, chore, revert.
+  Scope is optional. Summary in imperative mood, lowercase, no trailing period,
+  at most 72 characters. Mark breaking changes with `!` or a `BREAKING CHANGE:` footer.
+- Keep commits focused: one logical change per commit.
+
 ## Safety
 
 - No irreversible, paid or public actions without my explicit confirmation.
